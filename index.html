@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🧄 神機妙算 - AI 智慧烹飪助手</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="logo-area">
+            <h1>🧄 神機妙算</h1>
+        </div>
+        <p class="subtitle">清空冰箱神隊友！點選現有食材，讓 AI 為你量身打造專屬食譜</p>
+    </header>
+
+    <main class="main-container">
+        
+        <section class="fridge-section">
+            <h2><span class="icon">🛒</span> 步驟一：勾選現有食材（可複選）</h2>
+            
+            <div class="category-block">
+                <h3>🧄 辛香料與蔥薑蒜</h3>
+                <div class="ingredient-pool">
+                    <button class="ing-btn" data-name="蒜頭">🧄 蒜頭</button>
+                    <button class="ing-btn" data-name="九層塔">🌱 九層塔</button>
+                    <button class="ing-btn" data-name="青蔥">🌱 青蔥</button>
+                    <button class="ing-btn" data-name="生薑">🫚 生薑</button>
+                    <button class="ing-btn" data-name="辣椒">🌶️ 辣椒</button>
+                    <button class="ing-btn" data-name="洋蔥">🧅 洋蔥</button>
+                    <button class="ing-btn" data-name="香菜">🌿 香菜</button>
+                </div>
+            </div>
+
+            <div class="category-block">
+                <h3>🥬 新鮮蔬菜與菇類</h3>
+                <div class="ingredient-pool">
+                    <button class="ing-btn" data-name="茄子">🍆 茄子</button>
+                    <button class="ing-btn" data-name="番茄">🍅 番茄</button>
+                    <button class="ing-btn" data-name="高麗菜">🥬 高麗菜</button>
+                    <button class="ing-btn" data-name="青江菜">🥬 青江菜</button>
+                    <button class="ing-btn" data-name="空心菜">🥬 空心菜</button>
+                    <button class="ing-btn" data-name="白蘿蔔">🥕 白蘿蔔</button>
+                    <button class="ing-btn" data-name="紅蘿蔔">🥕 紅蘿蔔</button>
+                    <button class="ing-btn" data-name="香菇">🍄 香菇</button>
+                    <button class="ing-btn" data-name="金針菇">🍄 金針菇</button>
+                    <button class="ing-btn" data-name="玉米">🌽 玉米</button>
+                </div>
+            </div>
+
+            <div class="category-block">
+                <h3>🥩 蛋白質肉類與海鮮</h3>
+                <div class="ingredient-pool">
+                    <button class="ing-btn" data-name="雞肉">🍗 雞肉</button>
+                    <button class="ing-btn" data-name="豬肉片">🥩 豬肉片</button>
+                    <button class="ing-btn" data-name="三層肉">🥩 三層肉</button>
+                    <button class="ing-btn" data-name="牛肉絲">🥩 牛肉絲</button>
+                    <button class="ing-btn" data-name="蛤蜊">🦪 蛤蜊</button>
+                    <button class="ing-btn" data-name="蝦仁">🍤 蝦仁</button>
+                </div>
+            </div>
+
+            <div class="category-block">
+                <h3>⬜ 蛋豆製品與主食</h3>
+                <div class="ingredient-pool">
+                    <button class="ing-btn" data-name="雞蛋">🥚 雞蛋</button>
+                    <button class="ing-btn" data-name="豆腐">⬜ 豆腐</button>
+                    <button class="ing-btn" data-name="豆皮">🥢 豆皮</button>
+                    <button class="ing-btn" data-name="白飯">🍚 白飯</button>
+                    <button class="ing-btn" data-name="麵條">🍜 麵條</button>
+                    <button class="ing-btn" data-name="冬粉">🍜 冬粉</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="action-section">
+            <button id="calculate-btn">🔮 啟動神機妙算</button>
+        </section>
+
+        <section class="result-section">
+            <h2><span class="icon">🍳</span> 步驟二：AI 妙算推薦食譜</h2>
+            <div id="recipe-display" class="recipe-grid">
+                <p class="placeholder-text">💡 點選上方食材，並按下「啟動神機妙算」！</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 神機妙算 AI 智慧烹飪助手.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

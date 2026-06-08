@@ -1,0 +1,227 @@
+/* 全域設定 */
+body {
+    background: linear-gradient(135deg, #FAF9F5 0%, #F5F2EB 100%);
+    color: #3C3A36;
+    font-family: 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.main-container {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* 頁首樣式 */
+.site-header {
+    text-align: center;
+    background-color: #2D4A3E; /* 經典九層塔深綠 */
+    color: white;
+    padding: 40px 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.site-header h1 {
+    margin: 0;
+    font-size: 2.6rem;
+    letter-spacing: 2px;
+}
+
+.subtitle {
+    margin: 15px 0 0 0;
+    opacity: 0.85;
+    font-size: 1.1rem;
+}
+
+/* 區塊樣式 */
+.fridge-section, .result-section {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.03);
+}
+
+h2 {
+    color: #2D4A3E;
+    border-bottom: 2px solid #EAE6DF;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+.category-block {
+    margin-top: 20px;
+}
+
+.category-block h3 {
+    font-size: 1rem;
+    color: #7A756B;
+    margin-bottom: 10px;
+}
+
+/* 食材按鈕池與按鈕 */
+.ingredient-pool {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.ing-btn {
+    padding: 10px 16px;
+    border: 2px solid #EAE6DF;
+    border-radius: 25px;
+    background-color: white;
+    cursor: pointer;
+    font-size: 0.95rem;
+    color: #4A4741;
+    transition: all 0.2s ease;
+}
+
+.ing-btn:hover {
+    border-color: #A3B899;
+    transform: translateY(-2px);
+}
+
+/* 選中發亮特效 */
+.ing-btn.selected {
+    background-color: #E8F5E9; /* 淺九層塔綠 */
+    border-color: #4CAF50; /* 九層塔綠 */
+    color: #1B5E20;
+    font-weight: bold;
+    box-shadow: 0 0 12px rgba(76, 175, 80, 0.4);
+    transform: scale(1.05);
+}
+
+/* 妙算大按鈕 */
+.action-section {
+    text-align: center;
+    margin: 35px 0;
+}
+
+#calculate-btn {
+    background-color: #E53935; /* 經典番茄紅 */
+    color: white;
+    border: none;
+    padding: 16px 50px;
+    font-size: 1.3rem;
+    border-radius: 35px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 6px 20px rgba(229, 57, 53, 0.3);
+    transition: all 0.2s ease;
+}
+
+#calculate-btn:hover {
+    background-color: #D32F2F;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(229, 57, 53, 0.4);
+}
+
+/* 食譜卡片排版 */
+.recipe-card {
+    background: #FFFFFF;
+    border-radius: 12px;
+    padding: 25px;
+    margin-top: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    border-left: 6px solid #4CAF50;
+    animation: fadeInUp 0.4s ease;
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.recipe-title {
+    margin: 0 0 15px 0;
+    color: #2D4A3E;
+    font-size: 1.5rem;
+}
+
+.ing-tag {
+    background-color: #F0F4F1;
+    color: #2D4A3E;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    margin-right: 5px;
+    display: inline-block;
+    margin-top: 5px;
+}
+
+.ratio-text {
+    color: #E65100;
+    font-weight: bold;
+}
+
+.recipe-steps {
+    margin-top: 15px;
+}
+
+.recipe-steps ol {
+    padding-left: 20px;
+    line-height: 1.6;
+}
+
+.recipe-steps li {
+    margin-bottom: 8px;
+}
+
+/* 接地氣亮點：防翻車指南提示框 */
+.recipe-tip {
+    background-color: #FFF3E0; /* 暖澄黃底色 */
+    border-left: 4px solid #FF9800;
+    padding: 12px 15px;
+    border-radius: 6px;
+    color: #E65100;
+    margin-top: 20px;
+    font-size: 0.95rem;
+}
+
+/* 狀態提示與載入動畫 */
+.placeholder-text {
+    color: #A09A8E;
+    text-align: center;
+    padding: 30px 0;
+    font-style: italic;
+}
+
+.error-box {
+    background-color: #FFEBEE;
+    color: #C62828;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.loading-box {
+    text-align: center;
+    padding: 40px 0;
+    color: #2D4A3E;
+    font-weight: bold;
+}
+
+.spinner {
+    border: 4px solid rgba(0, 0, 0, 0.1);
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border-left-color: #4CAF50;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 15px auto;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.site-footer {
+    text-align: center;
+    color: #A09A8E;
+    font-size: 0.85rem;
+    padding: 30px 0;
+}
